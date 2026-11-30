@@ -1,2 +1,7 @@
 ## Навигация
-1. [Nginx](https://github.com/RsD1g/Main/tree/Operating-Systems-and-Environments/labs/task1)
+
+1. [Nginx](Task1)
+2. [Welcome to Docker](Task2)
+3. [Apache](Task3)
+4. [Adminer](Task4)
+5. [Alt Linux](Task5)
