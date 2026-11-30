@@ -8,7 +8,7 @@
 docker version
 ```
 
-![docker version](img/docker_version.png)
+![docker version](img1/docker_version.png)
 
 ### Контейнеры до запуска
 
@@ -16,7 +16,7 @@ docker version
 docker ps -a
 ```
 
-![docker ps -a](img/ps_before.png)
+![docker ps -a](img1/ps_before.png)
 
 ### Поиск образа
 
@@ -24,7 +24,7 @@ docker ps -a
 docker search nginx
 ```
 
-![docker search nginx](img/docker_screen.png)
+![docker search nginx](img1/docker_screen.png)
 
 ### Запуск
 
@@ -32,35 +32,35 @@ docker search nginx
 docker run -d --name my-nginx -p 81:80 nginx
 ```
 
-![docker run](img/run.png)
+![docker run](img1/run.png)
 
 ```shell
 docker ps -a
 ```
 
-![docker ps -a](img/ps_after_run.png)
+![docker ps -a](img1/ps_after_run.png)
 
 ```shell
 docker images
 ```
 
-![docker images](img/images.png)
+![docker images](img1/images.png)
 
 ```shell
 curl http://localhost:81/
 ```
 
-![curl](img/curl_nginx.png)
+![curl](img1/curl_nginx.png)
 
 http://localhost:81/
 
-![nginx в браузере](img/web_nginx.png)
+![nginx в браузере](img1/web_nginx.png)
 
 ```shell
 docker inspect nginx
 ```
 
-![docker inspect](img/inspect_image.png)
+![docker inspect](img1/inspect_image.png)
 
 Второй контейнер:
 
@@ -68,7 +68,7 @@ docker inspect nginx
 docker run -d --name nginx-my -p 82:80 nginx
 ```
 
-![второй контейнер](img/second.png)
+![второй контейнер](img1/second.png)
 
 ### Мониторинг
 
@@ -76,13 +76,13 @@ docker run -d --name nginx-my -p 82:80 nginx
 docker stats --no-stream
 ```
 
-![docker stats](img/2_stats.png)
+![docker stats](img1/2_stats.png)
 
 ```shell
 docker logs my-nginx
 ```
 
-![docker logs](img/logs.png)
+![docker logs](img1/logs.png)
 
 ### Внутри контейнера
 
@@ -90,18 +90,18 @@ docker logs my-nginx
 uname -a
 ```
 
-![uname](img/uname.png)
+![uname](img1/uname.png)
 
 ```shell
 cat /etc/os-release
 ```
 
-![os-release](img/os_release.png)
+![os-release](img1/os_release.png)
 
 ```shell
 fastfetch
 ```
 
-![fastfetch](img/fastfetch.png)
+![fastfetch](img1/fastfetch.png)
 
 Контейнеры `my-nginx` и `nginx-my` остановлены и удалены.

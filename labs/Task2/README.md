@@ -6,36 +6,36 @@
 ss -tuln | grep :8088
 ```
 
-![порт 8088](img/port.png)
+![порт 8088](img2/port.png)
 
 ```shell
 docker run -d -p 8088:80 --name welcome-to-docker docker/welcome-to-docker
 ```
 
-![запуск](img/run.png)
+![запуск](img2/run.png)
 
 http://localhost:8088/
 
-![Welcome to Docker](img/web.png)
+![Welcome to Docker](img2/web.png)
 
 ```shell
 uname -a
 cat /etc/os-release
 ```
 
-![ОС](img/os.png)
+![ОС](img2/os.png)
 
 ```shell
 top -b -n 1
 ```
 
-![top](img/top.png)
+![top](img2/top.png)
 
 ```shell
 apk update && apk add fastfetch
 fastfetch
 ```
 
-![fastfetch](img/fastfetch.png)
+![fastfetch](img2/fastfetch.png)
 
 Контейнер остановлен и удалён.
