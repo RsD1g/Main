@@ -36,6 +36,6 @@ apk update && apk add fastfetch
 fastfetch
 ```
 
-![fastfetch](img/fastfetch.png)
+![fastfetch](img/fastfetch.pg)
 
 Контейнер остановлен и удалён.
