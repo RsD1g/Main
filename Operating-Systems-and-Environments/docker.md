@@ -403,18 +403,18 @@ docker logout
  
 ### Ресурсы
  
-- [Что такое Docker?](/content/Docker/Docs/ThatIsDocker.md)
-- [Codespace](/content/Docker/Docs/Codespace.md)
-- [Dockerfile](/content/Docker/Docs/DockerfileInfo.md)
-- [Dockerfile + Docker Compose](/content/Docker/Docs/Dockerfile&DockerCompose.md)
-- [Жизненный цикл Docker-образа](/content/Docker/Docs/DockerImageLifecycle.md)
-- [Docker Hub](/content/Docker/Docs/DockerHub.md)
-- [docker stats](/content/Docker/Docs/dockerStats.md)
-- [Docker-сети](/content/Docker/Docs/Network.md)
-- [Portainer](/content/Docker/Docs/Portainer_info.md)
-- [Docker + Продакшн (Production)](/content/Docker/Docs/Productiom.md)
-- [docker container prune](/content/Docker/Docs/Prune.md)
-- [Основное отличие Stop от Down](/content/Docker/Docs/stopDown.md)
+- [Что такое Docker?](https://docs.docker.com/get-started/docker-overview/)
+- [Codespace](https://docs.github.com/en/codespaces/overview)
+- [Dockerfile](https://docs.docker.com/reference/dockerfile/)
+- [Dockerfile + Docker Compose](https://docs.docker.com/compose/)
+- [Жизненный цикл Docker-образа](https://docs.docker.com/get-started/docker-concepts/building-images/)
+- [Docker Hub](https://docs.docker.com/docker-hub/)
+- [docker stats](https://docs.docker.com/reference/cli/docker/container/stats/)
+- [Docker-сети](https://docs.docker.com/engine/network/)
+- [Portainer](https://docs.portainer.io/)
+- [Docker + Продакшн (Production)](https://docs.docker.com/compose/how-tos/production/)
+- [docker container prune](https://docs.docker.com/reference/cli/docker/container/prune/)
+- [Основное отличие Stop от Down](https://docs.docker.com/reference/cli/docker/compose/down/)
  
 > Если вы обнаружили ошибку в этом тексте — сообщите, пожалуйста, автору!
  
@@ -430,7 +430,7 @@ docker logout
  
 Для выполнения задания создайте в репозитории отдельную папку `Docker`, в ней папку `img` и папку `WelcomeToDocker` и в ней файл `README.md`.
  
-Выполните все этапы работы с проектом по примеру с [Nginx](/content/Docker/ImageLibrary/Nginx.md)
+Выполните все этапы работы с проектом по примеру с [Nginx](./labs/Task1/README.md)
  
 > Перед созданием проекта убедитесь, что порт `8088` не занят другим приложением!
  

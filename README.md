@@ -2,6 +2,6 @@
 - Это основная ветка
 - а че дальше писать...
 
-## Навигации
-- [Операционные системы](./Operating-Systems-and-Environments/)
-- [Основы алгоритмизации](./basics-of-algorithmization/)
+## Навигация
+- [Операционные системы](./Operating-Systems-and-Environments/README.md)
+- [Основы алгоритмизации](./basics-of-algorithmization/README.md)

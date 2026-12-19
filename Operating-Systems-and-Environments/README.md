@@ -1,7 +1,9 @@
+[К оглавлению](../README.md)
+
 ## Основа
 Это репозиторий-основа для навигации по другим репозиториям\конспектам - записям
 
-## Навигации
+## Навигация
 - [Гит](./git.md)
 - [Bash](./bash.md)
 - [Bashscript](./bashscript.md)
@@ -13,4 +15,4 @@
 - [Ollama](./Ollama.md)
 
 ## Лабораторные
-- [Docker Labs](./labs/)
+- [Docker Labs](./labs/README.md)

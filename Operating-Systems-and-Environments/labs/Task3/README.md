@@ -1,3 +1,5 @@
+[К списку лабораторных](../README.md)
+
 ## Task3. Apache
 
 ```shell
